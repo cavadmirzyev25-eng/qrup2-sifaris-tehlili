@@ -1,0 +1,102 @@
+sifaris_id,seher,mehsul,say,qiymet,mesafe_km,catdirilma_gun,status
+1001,Bakı,Klaviatura,2,79.79,16,1.0,Çatdırıldı
+1002,Lənkəran,Siçan,3,19.92,216,3.0,Çatdırıldı
+1003,Bakı,Flash disk,5,33.06,20,2.0,Qaytarıldı
+1004,Bakı,Klaviatura,3,55.98,16,3.0,Ləğv edildi
+1005,Gəncə,Siçan,2,20.12,351,6.0,Çatdırıldı
+1006,Sumqayıt,Siçan,3,59.04,34,3.0,çatdırıldı
+1007,Bakı,Flash disk,2,13.56,6,2.0,Çatdırıldı
+1008,Gəncə,Qulaqlıq,4,53.84,362,6.0,Çatdırıldı
+1009,Bakı,Siçan,5,43.54,12,2.0,Çatdırıldı
+1010,Gəncə,Klaviatura,2,119.76,367,5.0,Qaytarıldı
+1011,Sumqayıt,Klaviatura,5,103.42,42,3.0,Çatdırıldı
+1012,Bakı,Powerbank,2,47.91,12,2.0,Çatdırıldı
+1013,Gəncə,Telefon qabı,2,13.09,355,,Çatdırıldı
+1014,Şəki,Qulaqlıq,5,137.48,329,6.0,Çatdırıldı
+1015,Sumqayıt,Powerbank,5,66.66,31,3.0,Ləğv edildi
+1016,Bakı,Powerbank,4,85.07,16,2.0,Çatdırıldı
+1017,Bakı,Siçan,2,22.79,18,2.0,Çatdırıldı
+1018,Bakı,Powerbank,4,50.2,18,1.0,Çatdırıldı
+1019,Bakı,Powerbank,4,47.62,13,2.0,Çatdırıldı
+1020,Bakı,Telefon qabı,1,20.58,5,1.0,Çatdırıldı
+1021,Bakı,Qulaqlıq,2,87.21,14,1.0,Çatdırıldı
+1022,Bakı,Flash disk,3,21.34,5,2.0,Ləğv edildi
+1023,Gəncə,Telefon qabı,5,29.93,351,6.0,Çatdırıldı
+1024,Gəncə,Powerbank,4,76.75,360,6.0,Ləğv edildi
+1025,Gəncə,Qulaqlıq,1,38.37,357,5.0,Çatdırıldı
+1026,Şəki,Siçan,1,36.45,317,6.0,Çatdırıldı
+1027,Şəki,Powerbank,1,48.64,312,5.0,Çatdırıldı
+1028,Bakı,Klaviatura,1,75.12,21,1.0,Çatdırıldı
+1029,Lənkəran,Qulaqlıq,4,129.58,205,4.0,Çatdırıldı
+1030,Sumqayıt,Siçan,3,43.81,33,2.0,Çatdırıldı
+1031,Bakı,Klaviatura,5,101.97,6,2.0,Çatdırıldı
+1032,Şəki,Flash disk,2,24.63,317,5.0,Qaytarıldı
+1033,Lənkəran,Klaviatura,3,119.52,202,3.0,Çatdırıldı
+1034,Bakı,Telefon qabı,3,33.14,8,1.0,Çatdırıldı 
+1035,Gəncə,Powerbank,5,76.17,357,7.0,Çatdırıldı
+1036,Gəncə,Siçan,1,28.67,358,5.0,Çatdırıldı
+1037,Sumqayıt,Qulaqlıq,1,113.0,39,2.0,Çatdırıldı
+1038,Bakı,Qulaqlıq,5,85.41,17,3.0,Çatdırıldı
+1039,Bakı,Flash disk,1,22.49,23,1.0,Çatdırıldı
+1040,Bakı,Powerbank,3,44.97,24,1.0,Çatdırıldı
+1041,Sumqayıt,Klaviatura,3,57.83,43,-2.0,Çatdırıldı
+1042,Bakı,Klaviatura,1,119.47,21,2.0,Qaytarıldı
+1043,Gəncə,Klaviatura,3,117.74,360,5.0,Çatdırıldı
+1044,Bakı,Siçan,1,43.48,9,1.0,Çatdırıldı
+1045,Gəncə,Flash disk,4,23.29,358,6.0,Qaytarıldı
+1046,Lənkəran,Telefon qabı,5,38.25,213,4.0,Çatdırıldı
+1047,Şəki,Klaviatura,3,90.48,325,6.0,Çatdırıldı
+1048,Bakı,Telefon qabı,4,15.9,16,2.0,Çatdırıldı
+1049,Gəncə,Powerbank,1,76.35,353,6.0,Çatdırıldı
+1050,Bakı,Powerbank,5,36.67,19,3.0,Çatdırıldı
+1051,Sumqayıt,Powerbank,2,57.65,35,2.0,Çatdırıldı
+1052,Lənkəran,Flash disk,5,24.08,208,6.0,Ləğv edildi
+1053,Bakı,Klaviatura,3,112.58,6,2.0,Çatdırıldı
+1054,Lənkəran,Powerbank,4,76.74,216,4.0,Çatdırıldı
+1055,Şəki,Klaviatura,5,56.34,329,6.0,Çatdırıldı
+1056,Lənkəran,Klaviatura,5,94.18,213,4.0,Çatdırıldı
+1057,Bakı,Siçan,5,20.09,7,2.0,Çatdırıldı
+1058,Bakı,Klaviatura,3,82.4,8,2.0,Çatdırıldı
+1059,Sumqayıt,Klaviatura,3,79.09,44,3.0,Çatdırıldı
+1060,Bakı,Powerbank,5,52.63,20,3.0,Çatdırıldı
+1061,Sumqayıt,Powerbank,3,67.24,35,3.0,Çatdırıldı
+1062,Bakı,Siçan,2,45.19,19,2.0,Qaytarıldı
+1063,Bakı,Telefon qabı,3,32.89,12,1.0,Çatdırıldı
+1064,Sumqayıt,Powerbank,4,70.62,42,2.0,Ləğv edildi
+1065,Bakı,Klaviatura,5,60.03,13,2.0,Ləğv edildi
+1066,Bakı,Powerbank,5,30.64,10,3.0,Ləğv edildi
+1067,Gəncə,Siçan,2,19.64,358,5.0,Çatdırıldı
+1068,Gəncə,Flash disk,5,11.77,354,6.0,Çatdırıldı
+1069,Sumqayıt,Siçan,1,51.48,41,2.0,Çatdırıldı
+1070,Bakı,Powerbank,2,75.94,16,2.0,Çatdırıldı
+1071,Bakı,Qulaqlıq,1,0.0,16,2.0,Çatdırıldı
+1072,Bakı,Siçan,3,47.8,5,1.0,Çatdırıldı
+1073,Gəncə,Flash disk,5,31.28,368,6.0,Çatdırıldı
+1074,Sumqayıt,Flash disk,1,17.81,34,2.0,Çatdırıldı
+1075,Bakı,Telefon qabı,5,14.37,6,3.0,Çatdırıldı
+1076,Bakı,Qulaqlıq,1,132.27,24,2.0,Çatdırıldı
+1077,Lənkəran,Powerbank,4,68.18,206,4.0,Çatdırıldı
+1078,Sumqayıt,Klaviatura,3,51.72,32,2.0,Çatdırıldı
+1079,Sumqayıt,Powerbank,4,57.82,30,2.0,Çatdırıldı
+1080,Lənkəran,Flash disk,1,13.3,201,3.0,Çatdırıldı
+1081,Lənkəran,Telefon qabı,2,16.22,213,4.0,Ləğv edildi
+1082,Gəncə,Powerbank,4,88.27,361,6.0,Qaytarıldı
+1083,Şəki,Siçan,2,54.7,314,5.0,Qaytarıldı
+1084,Sumqayıt,Flash disk,1,24.01,31,2.0,Çatdırıldı
+1085,Şəki,Powerbank,2,56.83,325,5.0,Çatdırıldı
+1086,Şəki,Powerbank,4,78.01,311,5.0,Ləğv edildi
+1087,Sumqayıt,Telefon qabı,4,22.73,36,3.0,Çatdırıldı
+1088,Lənkəran,Siçan,2,30.76,212,5.0,Çatdırıldı
+1089,Bakı,Telefon qabı,5,31.22,16,2.0,Çatdırıldı
+1090,Lənkəran,Klaviatura,2,61.3,217,4.0,Çatdırıldı
+1091,Bakı,Telefon qabı,2,32.18,18,1.0,Çatdırıldı
+1092,Sumqayıt,Qulaqlıq,5,128.24,37,4.0,Çatdırıldı
+1093,Bakı,Klaviatura,5,72.31,8,2.0,Çatdırıldı
+1094,Sumqayıt,Klaviatura,1,71.5,39,1.0,Çatdırıldı
+1095,Lənkəran,Klaviatura,1,76.37,216,4.0,Çatdırıldı
+1096,Lənkəran,Powerbank,2,85.44,209,4.0,Çatdırıldı
+1097,Şəki,Telefon qabı,2,21.89,314,5.0,Çatdırıldı
+1098,Bakı,Flash disk,3,26.66,24,2.0,Çatdırıldı
+1099,Sumqayıt,Klaviatura,3,105.33,32,2.0,Çatdırıldı
+1100,Şəki,Telefon qabı,4,30.43,326,6.0,Çatdırıldı
+1021,Bakı,Qulaqlıq,2,87.21,14,1.0,Çatdırıldı
