@@ -16,4 +16,8 @@ Sifariş məlumatlarının təmizlənməsi, şəhər üzrə gəlir və çatdır�
 3. `qrup2_layihe.ipynb` faylını açıb xanaları ardıcıl işlədin.
 
 ## Qrup üzvləri
-- ...
+- Cavad Mirzəyev
+- Ayxan Əliyev
+- Fariz Qurbanlı
+- Nuray Məmmədli
+- Kamal Şərifov
