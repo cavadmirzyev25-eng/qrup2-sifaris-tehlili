@@ -16,8 +16,8 @@ Sifariş məlumatlarının təmizlənməsi, şəhər üzrə gəlir və çatdır�
 3. `qrup2_layihe.ipynb` faylını açıb xanaları ardıcıl işlədin.
 
 ## Qrup üzvləri
-- Cavad Mirzəyev
-- Ayxan Əliyev
-- Fariz Qurbanlı
-- Nuray Məmmədli
-- Kamal Şərifov
+- Cavad Mirzəyev: qrafiklər və model
+- Ayxan Əliyev: hesabat
+- Fariz Qurbanlı: mənfi müddət, tip, boş dəyər, təmiz faylın saxlanması
+- Nuray Məmmədli: təhlil
+- Kamal Şərifov: idxal, yoxlama, təkrar sətir, status
