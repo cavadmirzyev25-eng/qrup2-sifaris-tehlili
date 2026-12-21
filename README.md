@@ -7,7 +7,7 @@ Sifariş məlumatlarının təmizlənməsi, şəhər üzrə gəlir və çatdır�
 - `qrup2_sifarisler.csv`: orijinal data (dəyişdirilmir)
 - `qrup2_sifarisler_temiz.csv`: təmizlənmiş data (notebook yaradır)
 - `hesabat.xlsx`: Excel hesabatı (notebook yaradır)
-- `hesabat_metni.docx`: 1 səhifəlik hesabat
+- `hesabat_metni.docx.md`: 1 səhifəlik hesabat
 - `requirements.txt`: lazımi kitabxanalar
 
 ## İşlətmə
